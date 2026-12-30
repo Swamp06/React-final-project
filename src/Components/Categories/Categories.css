@@ -1,0 +1,19 @@
+.categories-list{
+    width: 100%;
+    margin-top: 100px;
+    padding: 20px 100px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    align-items: center;
+}
+.category{
+    width: 500px;
+    height: 50px;
+    background-color: rgb(226, 239, 251);
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+}

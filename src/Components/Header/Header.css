@@ -1,0 +1,46 @@
+header{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(45deg , black , #271A00);
+    padding: 0 8%;
+}
+.nav_bar{
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    color: white;
+    column-gap: 50px;
+    font-size: 16px;
+    font-weight: 600;
+}
+.nav_bar .Link{
+    cursor: pointer;
+    color: white;
+    text-decoration: none;
+}
+
+.nav_bar button{
+    background-color: #FFAC12;
+    border: none;
+    color: black;
+    width: 200px;
+    height: 50px;
+    border-radius: 0 20px 0 0 ;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.nav_bar button span{
+    color: white;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: left;
+}
+.logo img{
+    cursor: pointer;
+}

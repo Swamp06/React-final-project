@@ -1,0 +1,288 @@
+
+.banner{
+  width: 100%;
+  height: 1000px;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  object-fit: cover;
+  background-image: url("./banner.jpg");
+  mix-blend-mode: multiply;
+  position: relative;
+  padding: 0 8%;
+}
+
+.banner::before{
+  content: '';
+  display: block;
+  left: 0;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(45deg ,rgba(0, 0, 0, 0.688) , rgba(0, 0, 0, 0.164));
+  z-index: 1;
+}
+
+.banner-content{
+  display: flex;
+  flex-direction: column;
+  padding-top: 120px;
+  z-index: 5;
+  row-gap: 20px;
+}
+.banner-content .banner-title{
+  color: white;
+  font-size: 80px;
+  font-weight: 700;
+  width: 500px;
+  z-index: inherit;
+}
+.banner-content .banner-desc{
+  width: 500px;
+  font-weight: 400;
+  font-size: 20px;
+  color: rgb(168, 168, 168);
+  z-index: inherit;
+}
+.banner-part{
+  width: 84%;
+  height: 100px;
+  background-color: white;
+  z-index: 10;
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  align-items: start;
+  padding: 40px;
+}
+.banner-part span{
+  font-size: 20px;
+  font-weight: 700;
+}
+.banner-part span span{
+  margin-left: 15px;
+  color: #FFAC12;
+}
+
+
+.good-hands-block{
+  width: 100%;
+  height: 900px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 100px;
+}
+.good-hands-image{
+  height: 100%;
+  width: 49%;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  background-image: url("lev.png");
+}
+.good-hands-image2{
+  height: 100%;
+  width: 49%;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  background-image: url("people.png");
+}
+.good-hands-info2{
+  padding-left: 8%;
+  justify-content: end !important;
+}
+.good-hands-info{
+  width: 49%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  row-gap: 25px;
+  padding-top: 70px;
+}
+
+.good-hands-info .good-hands-title{
+  font-size: 50px;
+  font-weight: 600;
+}
+
+.good-hands-info .good-hands-desc{
+  font-size: 22px;
+  color: rgb(145, 145, 145);
+  width: 600px;
+  line-height: 30px;
+  font-weight: 300;
+  
+}
+
+
+
+
+.good-hands-info button{
+    background-color: black;
+    border: none;
+    color: white;
+    width: 220px;
+    height: 70px;
+    border-radius: 0 20px 0 0 ;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+}
+.good-hands-info button span{
+    color: #FFAC12;
+}
+
+
+.find-place{
+  width: 84%;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  row-gap: 20px;
+  margin: 150px auto;
+}
+.find-place-title{
+  font-size: 50px;
+  font-weight: 600;
+}
+.find-place-filters{
+  margin-top: 60px;
+  width: 100%;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 10px 10px 30px 10px rgba(0, 0, 0, 0.12);
+  border-radius: 25px;
+}
+.find-place-filters div{
+  width: 25%;
+  height: 100%;
+  padding: 50px 30px;
+  background-color: #ffffff;
+  display: flex;
+  column-gap: 10px;
+  align-items: center;
+  justify-content: start;
+}
+
+.find-place-filters div:not(:last-child){
+  border-right: 2px solid #E4E4E4;
+}
+.find-place-filters div:first-child{
+  border-radius: 25px 0 0 25px;
+}
+.find-place-filters div:last-child{
+  border-radius: 0 25px 25px 0;
+}
+.find-place-filters div span{
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.find-place-filters div svg{
+  margin-top: 3px;
+}
+
+
+.good-hands-block3{
+  width: 100%;
+  padding: 150px;
+  height: 700px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(45deg , black ,#271A00);
+}
+
+.good-hands3-info{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  row-gap: 20px;
+  text-align: center;
+}
+
+.good-hands3-info button{
+    background-color: #FFAC12;
+    border: none;
+    color: black;
+    width: 200px;
+    height: 70px;
+    border-radius: 0 20px 0 0 ;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.good-hands3-info button span{
+    color: white;
+}
+.good-hands3-info .good-hands3-title{
+  font-size: 50px;
+  font-weight: 600;
+  color: white;
+}
+.good-hands3-info .good-hands3-desc{
+  font-size: 20px;
+  font-weight: 300;
+  color: #ffffff8a;
+  width: 450px;
+}
+
+.client-desc{
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 40px;
+  margin: 150px auto;
+}
+.client-desc span {
+  font-size: 24px;
+  font-weight: 600;
+  width: 100%;
+}
+.client-desc .gradient-line{
+  width: 100%;
+}
+
+.clients{
+  width: 84%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.clients div{
+  width: 350px;
+  height: 150px;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  column-gap: 20px;
+}
+.clients .clients-main{
+  background-color: black;
+}
+.clients .clients-main div{
+  color: white;
+}
+.clients div div{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  padding: 0;
+}
+.clients div div .clients-name {
+  font-size: 16;
+  font-weight: 600;
+}
+.clients div div .clients-role {
+  font-size: 16;
+  font-weight: 300;
+  color: #979797;
+}

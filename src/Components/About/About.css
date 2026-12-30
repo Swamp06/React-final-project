@@ -1,0 +1,36 @@
+.about {
+  padding: 60px 8% 0;
+}
+.about h1 {
+  text-align: center;
+  font-size: 50px;
+}
+.about p {
+  color: #777;
+  line-height: 1.6;
+}
+.about-story {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin-top: 40px;
+}
+.about-story img,
+.about-story div {
+  width: 50%;
+}
+.about-story h2 {
+  font-size: 36px;
+}
+.about-values {
+  display: flex;
+  gap: 30px;
+  margin-top: 60px;
+}
+.about-values div {
+  flex: 1;
+  padding: 25px;
+  text-align: center;
+  background: #f4f4f4;
+  border-radius: 0 25px 0 25px;
+}
